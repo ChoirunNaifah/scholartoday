@@ -45,8 +45,7 @@ Data diambil dari layanan API publik berikut:
 ---
 
 
-## 📂 Struktur Folder (Ringkas)
-
+## 📂 Struktur Folder
 ```
 src/
  ├── components/
@@ -119,7 +118,6 @@ Pendekatan ini dipilih untuk menyederhanakan konfigurasi dan meningkatkan efisie
 
 ## 👤 Informasi Pengembang
 
-**Nama:** Choirun Naifah
-Mini Project Frontend Development
+**Nama:** Choirun Naifah 
 
 ---
